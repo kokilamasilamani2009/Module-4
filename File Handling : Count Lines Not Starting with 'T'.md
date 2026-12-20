@@ -12,8 +12,25 @@ To write a Python program that counts the number of lines in a text file `story.
 4. After processing all lines, print the `count` value, which represents the number of lines that do not start with `'T'`.
 
 ## 🧾 Program
-Add code here
+```
+count = 0
+
+try:
+    with open("story.txt", "r") as f:
+        for line in f:
+            if not line.startswith('T'):
+                count += 1
+
+    print("Number of lines:", count)
+
+except FileNotFoundError:
+    print("File not found. Please check the file name.")
+```
 
 ## Output
+<img width="736" height="102" alt="image" src="https://github.com/user-attachments/assets/5cc41a81-142b-4c96-9d81-d920921ef99a" />
+
 
 ## Result
+Thus, the Python program to count lines that do not start with 'T' was executed with proper exception handling using try-except.
+
